@@ -1,7 +1,7 @@
 {
  "format": 1,
- "rev": 1,
- "updated": "2026-12-28",
+ "rev": 2,
+ "updated": "2026-12-29",
  "channels": [
   {
    "key": "las estrellas",
@@ -65,8 +65,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png",
    "options": [
     "U|https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8",
-    "U|http://138.121.15.230:9002/DISTRITO-COMEDIA/playlist.m3u8",
-    "U|http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8"
+    "U|http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8",
+    "U|http://138.121.15.230:9002/DISTRITO-COMEDIA/playlist.m3u8"
    ]
   },
   {
@@ -75,8 +75,6 @@
    "group": "Más Famosos",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
    "options": [
-    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/564194.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52524.m3u8",
     "U|http://168.228.44.241:9997/play/a06p/index.m3u8"
    ]
   },
@@ -98,8 +96,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
    "options": [
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52523.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18514.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52523.m3u8"
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52523.m3u8",
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18514.m3u8"
    ]
   },
   {
@@ -108,9 +106,9 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://187.245.231.226:8000/play/a0lr/index.m3u8",
+    "U|http://181.115.239.66:8000/play/a012/index.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10084.m3u8",
-    "U|http://181.115.239.66:8000/play/a012/index.m3u8"
+    "U|http://186.33.57.100:8000/play/a1ew/index.m3u8"
    ]
   },
   {
@@ -120,8 +118,8 @@
    "logo": "https://i.imgur.com/oT5CAvd.png",
    "options": [
     "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/564201.m3u8",
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/73166.m3u8",
-    "U|http://181.119.177.253:8000/play/a0ds/index.m3u8"
+    "U|http://181.119.177.253:8000/play/a0ds/index.m3u8",
+    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/73166.m3u8"
    ]
   },
   {
@@ -131,8 +129,8 @@
    "logo": "https://i.imgur.com/n0kd17r.png",
    "options": [
     "U|http://45.182.22.53:8000/play/a09x/index.m3u8?fbclid=Iwb21leAUpZV5jbGNrBSllUmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEe6T7KyltuhxZUKGf2hFi8JWpnhnH0S2NIFUXX4PA0TJvdNKiyJ6xMB_cKg58_aem_3yQIfSJ_A-clU4K8PJSj7w",
-    "U|http://187.245.231.227:8000/play/a0qe/index.m3u8",
-    "U|http://181.119.177.253:8000/play/a00t/index.m3u8"
+    "U|http://181.119.177.253:8000/play/a00t/index.m3u8",
+    "U|http://187.245.231.227:8000/play/a0qe/index.m3u8"
    ]
   },
   {
@@ -141,8 +139,8 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://201.207.54.159:8000/play/a06m/index.m3u8",
     "U|http://45.182.22.53:8000/play/a09x/index.m3u8?fbclid=Iwb21leAUpZV5jbGNrBSllUmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEe6T7KyltuhxZUKGf2hFi8JWpnhnH0S2NIFUXX4PA0TJvdNKiyJ6xMB_cKg58_aem_3yQIfSJ_A-clU4K8PJSj7w",
+    "U|http://201.207.54.159:8000/play/a06m/index.m3u8",
     "U|https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8"
    ]
   },
@@ -152,9 +150,9 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
+    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/564211.m3u8",
     "U|http://170.244.209.30:8000/play/a13v/index.m3u8",
-    "U|https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8",
-    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/564211.m3u8"
+    "U|https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8"
    ]
   },
   {
@@ -185,9 +183,9 @@
    "group": "Más Famosos",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
    "options": [
-    "U|https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8",
+    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/564222.m3u8",
     "U|http://138.121.15.230:9002/UNIVISION/index.m3u8",
-    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/564222.m3u8"
+    "U|https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8"
    ]
   },
   {
@@ -218,8 +216,8 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|https://stream.ads.ottera.tv/playlist.m3u8?network_id=6403",
     "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/534844.m3u8",
+    "U|https://stream.ads.ottera.tv/playlist.m3u8?network_id=6403",
     "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/534796.m3u8"
    ]
   },
@@ -240,7 +238,6 @@
    "group": "Más Famosos",
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
    "options": [
-    "U|http://181.119.177.253:8000/play/a0cy/index.m3u8",
     "U|http://186.33.57.100:8000/play/a1t9/index.m3u8",
     "U|http://186.33.57.100:8000/play/a2oo/index.m3u8"
    ]
@@ -262,9 +259,9 @@
    "group": "Más Famosos",
    "logo": "https://i.imgur.com/NNd1lYl.png",
    "options": [
-    "U|http://45.171.64.30:6060/play/a013/index.m3u8",
     "U|https://streaming.onnethn.com/GOLDEN_HD/index.m3u8",
-    "U|http://138.121.15.230:9002/GOLDEN/index.m3u8"
+    "U|http://138.121.15.230:9002/GOLDEN/index.m3u8",
+    "U|http://45.171.64.30:6060/play/a013/index.m3u8"
    ]
   },
   {
@@ -273,7 +270,6 @@
    "group": "Más Famosos",
    "logo": "https://i.imgur.com/SlSbcp3.png",
    "options": [
-    "U|http://38.236.104.163:51002/play/a09n/index.m3u8",
     "U|http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/52538"
    ]
@@ -284,9 +280,9 @@
    "group": "Más Famosos",
    "logo": "https://i.imgur.com/JMa7jws.png",
    "options": [
+    "U|http://45.186.106.207:8000/play/a06v/index.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18490.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18490.m3u8",
-    "U|http://45.186.106.207:8000/play/a06v/index.m3u8"
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18490.m3u8"
    ]
   },
   {
@@ -295,7 +291,6 @@
    "group": "Deportes",
    "logo": "https://i.imgur.com/B26qL3e.png",
    "options": [
-    "U|http://45.173.198.59:8080/hls/nginx3.m3u8",
     "U|http://168.196.127.137:6001/play/a06p/index.m3u8"
    ]
   },
@@ -318,18 +313,7 @@
    "options": [
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10700.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52517.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/71517.m3u8"
-   ]
-  },
-  {
-   "key": "disney xd",
-   "name": "Disney XD",
-   "group": "Kids",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
-   "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/9005.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10005.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10148.m3u8"
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/52517"
    ]
   },
   {
@@ -338,9 +322,9 @@
    "group": "Kids",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10676.m3u8",
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/24985.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/10676"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/24985.m3u8",
+    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/23855.m3u8",
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/23855.m3u8"
    ]
   },
   {
@@ -351,7 +335,7 @@
    "options": [
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10041.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/8895.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/61632.m3u8"
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/61632"
    ]
   },
   {
@@ -360,9 +344,7 @@
    "group": "Kids",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/72814.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/9017.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/72813.m3u8"
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/9017"
    ]
   },
   {
@@ -382,9 +364,9 @@
    "group": "Kids",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
    "options": [
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/8091.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/71164.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10683.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/8091.m3u8"
+    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/71164.m3u8"
    ]
   },
   {
@@ -404,9 +386,9 @@
    "group": "Kids",
    "logo": "https://i.imgur.com/WxLHBwu.png",
    "options": [
-    "U|https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
     "U|http://186.33.0.57:8000/play/a02s/index.m3u8",
-    "U|http://181.119.177.253:8000/play/a06c/index.m3u8"
+    "U|http://181.119.177.253:8000/play/a06c/index.m3u8",
+    "U|https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
    ]
   },
   {
@@ -415,9 +397,9 @@
    "group": "Kids",
    "logo": "",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/9851.m3u8",
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/5559.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/5559.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/5559.m3u8"
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/62914.m3u8"
    ]
   },
   {
@@ -426,9 +408,9 @@
    "group": "Cine y Series",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/23721.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/72012.m3u8",
-    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/8876"
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18422.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/23721"
    ]
   },
   {
@@ -438,8 +420,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
    "options": [
     "U|http://185.227.34.179:8080/hbo-2-hd/index.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/8771.m3u8",
-    "U|http://168.228.44.241:9997/play/a00c/index.m3u8"
+    "U|http://168.228.44.241:9997/play/a00c/index.m3u8",
+    "U|http://45.171.64.30:6060/play/a00i/index.m3u8"
    ]
   },
   {
@@ -448,8 +430,8 @@
    "group": "Cine y Series",
    "logo": "",
    "options": [
-    "U|http://200.115.120.1:8000/play/ca137/index.m3u8",
     "U|http://201.174.175.3:8000/play/a0y2/index.m3u8?hls",
+    "U|http://200.115.120.1:8000/play/ca137/index.m3u8",
     "U|http://181.119.177.253:8000/play/a00z/index.m3u8"
    ]
   },
@@ -460,8 +442,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png",
    "options": [
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10723.m3u8",
-    "U|http://200.115.120.1:8000/play/ca135/index.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10723.m3u8"
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10723.m3u8",
+    "U|http://200.115.120.1:8000/play/ca135/index.m3u8"
    ]
   },
   {
@@ -470,8 +452,8 @@
    "group": "Cine y Series",
    "logo": "",
    "options": [
-    "U|http://45.171.64.30:6060/play/a00l/index.m3u8",
     "U|http://45.228.234.30:16000/play/a00c/index.m3u8",
+    "U|http://45.171.64.30:6060/play/a00l/index.m3u8",
     "U|http://45.5.117.57:8999/play/a05u/index.m3u8"
    ]
   },
@@ -481,9 +463,9 @@
    "group": "Cine y Series",
    "logo": "https://i.imgur.com/cZWoJWD.png",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/8730.m3u8",
     "U|http://181.119.177.253:8000/play/a0ei/index.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10134.m3u8"
+    "U|http://168.228.44.241:9997/play/a02r/index.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/10134"
    ]
   },
   {
@@ -493,8 +475,8 @@
    "logo": "https://i.imgur.com/T4A6rEI.png",
    "options": [
     "U|http://138.121.15.230:9002/TNT/index.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/73138.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/73138.m3u8"
+    "U|http://168.228.44.241:9997/play/a05s/index.m3u8",
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10059.m3u8"
    ]
   },
   {
@@ -503,8 +485,8 @@
    "group": "Cine y Series",
    "logo": "",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18496.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18496.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18496.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10765.m3u8"
    ]
   },
@@ -515,8 +497,8 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
    "options": [
     "U|http://45.186.106.207:8000/play/a00y/index.m3u8",
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/71954.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52534.m3u8"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52534.m3u8",
+    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/71954.m3u8"
    ]
   },
   {
@@ -526,8 +508,7 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
    "options": [
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10075.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10680.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/18507"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10680.m3u8"
    ]
   },
   {
@@ -536,9 +517,7 @@
    "group": "Cine y Series",
    "logo": "",
    "options": [
-    "U|http://45.5.116.228:8000/play/a07j/index.m3u8",
-    "U|http://168.228.44.241:9997/play/a03b/index.m3u8",
-    "U|http://45.228.234.30:16000/play/a01o/index.m3u8"
+    "U|http://45.5.116.228:8000/play/a07j/index.m3u8"
    ]
   },
   {
@@ -547,9 +526,8 @@
    "group": "Cine y Series",
    "logo": "",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18501.m3u8",
     "U|http://45.228.234.30:16000/play/a01b/index.m3u8",
-    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/10752"
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/18501"
    ]
   },
   {
@@ -558,9 +536,9 @@
    "group": "Cine y Series",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/72997.m3u8",
-    "U|http://45.228.234.30:16000/play/a05f/index.m3u8",
-    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/72997"
+    "U|http://186.33.0.57:8000/play/a023/index.m3u8",
+    "U|https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8",
+    "U|http://168.228.44.241:9997/play/a01a/index.m3u8"
    ]
   },
   {
@@ -571,7 +549,7 @@
    "options": [
     "U|http://181.119.177.253:8000/play/a0ej/index.m3u8",
     "U|http://45.171.64.30:6060/play/a02b/index.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10754.m3u8"
+    "U|http://45.228.234.30:16000/play/a06c/index.m3u8"
    ]
   },
   {
@@ -580,9 +558,9 @@
    "group": "Cine y Series",
    "logo": "",
    "options": [
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/10044.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10044.m3u8",
-    "U|http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4795.m3u8"
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10044.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/10044",
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/10044"
    ]
   },
   {
@@ -592,8 +570,8 @@
    "logo": "https://i.imgur.com/yj8RNnG.png",
    "options": [
     "U|http://45.171.64.30:6060/play/a051/index.m3u8",
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/10107.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/5553.m3u8"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/5553.m3u8",
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/24989.m3u8"
    ]
   },
   {
@@ -602,31 +580,7 @@
    "group": "Cine y Series",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10686.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18061.m3u8",
-    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/10686"
-   ]
-  },
-  {
-   "key": "fox movies",
-   "name": "FOX Movies",
-   "group": "Cine y Series",
-   "logo": "",
-   "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/53163.m3u8",
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/25035.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/53247.m3u8"
-   ]
-  },
-  {
-   "key": "fox comedy",
-   "name": "FOX Comedy",
-   "group": "Cine y Series",
-   "logo": "",
-   "options": [
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/25032.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/25032.m3u8",
-    "U|http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/25032.m3u8"
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/18061"
    ]
   },
   {
@@ -636,8 +590,8 @@
    "logo": "",
    "options": [
     "U|http://45.186.106.207:8000/play/a01n/index.m3u8",
-    "U|http://181.78.8.199:8000/play/a0k0/index.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/70911.m3u8"
+    "U|http://45.228.234.62:8000/play/a032/index.m3u8",
+    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/10677.m3u8"
    ]
   },
   {
@@ -646,9 +600,9 @@
    "group": "Cine y Series",
    "logo": "",
    "options": [
+    "U|http://187.245.231.226:8000/play/a0nz/index.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10007.m3u8",
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/10702.m3u8",
-    "U|http://187.245.231.226:8000/play/a0nz/index.m3u8"
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10007.m3u8"
    ]
   },
   {
@@ -657,9 +611,9 @@
    "group": "Cine y Series",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
    "options": [
-    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/318632.m3u8",
     "U|http://45.5.116.228:8000/play/a06a/index.m3u8",
-    "U|http://45.171.64.30:6060/play/a01u/index.m3u8"
+    "U|http://45.171.64.30:6060/play/a01u/index.m3u8",
+    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/318632.m3u8"
    ]
   },
   {
@@ -668,20 +622,9 @@
    "group": "Cine y Series",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10753.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52649.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/52649"
-   ]
-  },
-  {
-   "key": "discovery channel",
-   "name": "Discovery Channel",
-   "group": "Otros",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-   "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/4660.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/8437.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10140.m3u8"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10049.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/10753"
    ]
   },
   {
@@ -690,9 +633,9 @@
    "group": "Otros",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
    "options": [
+    "U|http://187.245.231.226:8000/play/a0lp/index.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/5714.m3u8",
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/5714.m3u8",
-    "U|http://187.245.231.226:8000/play/a0lp/index.m3u8"
+    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/5714.m3u8"
    ]
   },
   {
@@ -701,9 +644,9 @@
    "group": "Otros",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
    "options": [
+    "U|http://45.171.64.30:6060/play/a033/index.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52477.m3u8",
-    "U|http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/899.m3u8",
-    "U|http://45.171.64.30:6060/play/a033/index.m3u8"
+    "U|http://45.5.118.152:8000/play/a09l/index.m3u8"
    ]
   },
   {
@@ -712,9 +655,9 @@
    "group": "Otros",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/5460.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52541.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/61816.m3u8"
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/61816",
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/5460"
    ]
   },
   {
@@ -723,9 +666,8 @@
    "group": "Otros",
    "logo": "",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/5458.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/8747.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/8747"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10694.m3u8",
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/5458"
    ]
   },
   {
@@ -736,7 +678,7 @@
    "options": [
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18522.m3u8",
     "U|http://181.119.177.253:8000/play/a04k/index.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52514.m3u8"
+    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/10697.m3u8"
    ]
   },
   {
@@ -745,19 +687,9 @@
    "group": "Otros",
    "logo": "https://i.imgur.com/yNFmUkE.png",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10698.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10698.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10698.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/10698"
-   ]
-  },
-  {
-   "key": "discovery civilization",
-   "name": "Discovery Civilization",
-   "group": "Otros",
-   "logo": "",
-   "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18470.m3u8",
-    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/18470"
    ]
   },
   {
@@ -766,9 +698,8 @@
    "group": "Otros",
    "logo": "",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/8791.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/53090.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/23781.m3u8"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/8791.m3u8",
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/8791"
    ]
   },
   {
@@ -778,8 +709,8 @@
    "logo": "https://i.imgur.com/4DfnOTA.png",
    "options": [
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52490.m3u8",
-    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/534817.m3u8",
-    "U|http://181.78.8.199:8000/play/a0g9/index.m3u8"
+    "U|http://181.78.8.199:8000/play/a0g9/index.m3u8",
+    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/534817.m3u8"
    ]
   },
   {
@@ -790,17 +721,6 @@
    "options": [
     "U|http://200.115.120.1:8000/play/ca048/index.m3u8",
     "U|http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/567904"
-   ]
-  },
-  {
-   "key": "eltrece",
-   "name": "eltrece",
-   "group": "Más Famosos",
-   "logo": "",
-   "options": [
-    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/490440.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10077.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10077.m3u8"
    ]
   },
   {
@@ -831,9 +751,9 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/5555.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/5555.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52478.m3u8"
+    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/5555.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/5555",
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/5555"
    ]
   },
   {
@@ -842,8 +762,8 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18402.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18402.m3u8",
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18402.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/18723"
    ]
   },
@@ -853,9 +773,8 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18731.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18437.m3u8",
-    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/18731"
+    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/318384.m3u8"
    ]
   },
   {
@@ -875,9 +794,9 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/10072.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/58741.m3u8",
     "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/428948.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/58741.m3u8"
+    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/429002.m3u8"
    ]
   },
   {
@@ -887,8 +806,8 @@
    "logo": "https://i.imgur.com/1pA0Tid.png",
    "options": [
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10777.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/10531",
-    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/10777"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10531.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10777.m3u8"
    ]
   },
   {
@@ -897,9 +816,8 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52593.m3u8",
     "U|http://177.10.184.60:8002/play/a01o/index.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52593.m3u8"
+    "U|http://186.33.1.71:8000/play/a04x/index.m3u8"
    ]
   },
   {
@@ -909,8 +827,8 @@
    "logo": "",
    "options": [
     "U|http://45.171.64.30:6060/play/a040/index.m3u8",
-    "U|http://168.228.44.241:9997/play/a02j/index.m3u8",
-    "U|http://181.78.8.199:8000/play/a071/index.m3u8"
+    "U|http://181.78.8.199:8000/play/a071/index.m3u8",
+    "U|http://168.228.44.241:9997/play/a02j/index.m3u8"
    ]
   },
   {
@@ -919,9 +837,9 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/954.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/9303.m3u8",
-    "U|http://45.171.64.30:6060/play/a00t/index.m3u8"
+    "U|http://45.171.64.30:6060/play/a00t/index.m3u8",
+    "U|http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/3036.m3u8",
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10175.m3u8"
    ]
   },
   {
@@ -931,8 +849,8 @@
    "logo": "",
    "options": [
     "U|http://45.5.118.152:8000/play/a01w/index.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/72293.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/72294.m3u8"
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/9015.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/72294"
    ]
   },
   {
@@ -941,8 +859,6 @@
    "group": "Cine y Series",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/61538.m3u8",
-    "U|http://168.228.44.241:9997/play/a03a/index.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52530.m3u8"
    ]
   },
@@ -952,8 +868,6 @@
    "group": "Cine y Series",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10772.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10772.m3u8",
     "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/10772"
    ]
   },
@@ -963,9 +877,9 @@
    "group": "Cine y Series",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/9995.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/9995.m3u8",
-    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/9995.m3u8"
+    "U|http://181.78.21.38:8000/play/a09o/index.m3u8",
+    "U|http://168.228.44.241:9997/play/a03d/index.m3u8"
    ]
   },
   {
@@ -975,8 +889,8 @@
    "logo": "https://i.imgur.com/H3PzGZW.png",
    "options": [
     "U|http://45.228.234.62:8000/play/a06o/index.m3u8",
-    "U|http://168.196.127.137:6001/play/a08n/index.m3u8",
-    "U|http://168.228.44.241:9997/play/a02p/index.m3u8"
+    "U|http://168.228.44.241:9997/play/a02p/index.m3u8",
+    "U|http://168.196.127.137:6001/play/a08n/index.m3u8"
    ]
   },
   {
@@ -1001,17 +915,6 @@
    ]
   },
   {
-   "key": "fox sports premium",
-   "name": "Fox Sports Premium",
-   "group": "Deportes",
-   "logo": "",
-   "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/9981.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/9981.m3u8",
-    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/428665.m3u8"
-   ]
-  },
-  {
    "key": "tyc sports",
    "name": "TyC Sports",
    "group": "Deportes",
@@ -1028,9 +931,9 @@
    "group": "Deportes",
    "logo": "",
    "options": [
+    "U|https://s2.bufaloweb.com/bufalo9/index.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10083.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/58713.m3u8",
-    "U|https://s2.bufaloweb.com/bufalo9/index.m3u8"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/58713.m3u8"
    ]
   },
   {
@@ -1039,8 +942,8 @@
    "group": "Deportes",
    "logo": "",
    "options": [
-    "U|http://45.188.229.33:8000/play/a1ix/index.m3u8",
     "U|http://38.252.208.34:40000/play/a0l5/index.m3u8",
+    "U|http://45.188.229.33:8000/play/a1ix/index.m3u8",
     "U|http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4750.m3u8"
    ]
   },
@@ -1050,8 +953,6 @@
    "group": "Deportes",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/71919.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/71919.m3u8",
     "U|http://177.53.153.207:8000/play/a008/index.m3u8"
    ]
   },
@@ -1061,9 +962,7 @@
    "group": "Deportes",
    "logo": "https://imgx.fubo.tv/station_logos/fs2_c.png",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52605.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10708.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52605.m3u8"
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/9983.m3u8"
    ]
   },
   {
@@ -1073,7 +972,6 @@
    "logo": "",
    "options": [
     "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/534791.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52195.m3u8",
     "U|http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/534791"
    ]
   },
@@ -1085,7 +983,7 @@
    "options": [
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/71118.m3u8",
     "U|http://neospaxy.top:8080/8141768508294/fa788c17cffa/71118",
-    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/62913"
+    "U|http://168.228.44.241:9997/play/a07u/index.m3u8"
    ]
   },
   {
@@ -1116,9 +1014,9 @@
    "group": "Kids",
    "logo": "",
    "options": [
-    "U|http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
+    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10003.m3u8",
     "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10003.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10003.m3u8"
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/10003"
    ]
   },
   {
@@ -1139,8 +1037,8 @@
    "logo": "",
    "options": [
     "U|https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/nettv/livestream2/chunks.m3u8",
-    "U|https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/chunks.m3u8",
-    "R|srregio.online/php/regiotv_external.php?canal=NETTV"
+    "R|srregio.online/php/regiotv_external.php?canal=NETTV",
+    "U|https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/chunks.m3u8"
    ]
   },
   {
@@ -1160,9 +1058,7 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://88.212.7.14/live/ngc_hun/index.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/61219.m3u8",
-    "U|http://neospaxy.top:8080/8141768508294/fa788c17cffa/61219"
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/61219"
    ]
   },
   {
@@ -1171,8 +1067,8 @@
    "group": "Más Famosos",
    "logo": "https://i.imgur.com/IZxjnyp.png",
    "options": [
-    "U|https://estrellatv-glewed.amagi.tv/playlist.m3u8",
     "R|srregio.online/php/regiotv_external.php?canal=ESTRELLA TV",
+    "U|https://estrellatv-glewed.amagi.tv/playlist.m3u8",
     "U|https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8"
    ]
   },
@@ -1204,9 +1100,7 @@
    "group": "Más Famosos",
    "logo": "https://imgx.fubo.tv/station_logos/telemundo_c.png",
    "options": [
-    "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/490417.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52657.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52657.m3u8"
+    "U|https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8"
    ]
   },
   {
@@ -1236,9 +1130,9 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://45.182.22.53:8000/play/a091/index.m3u8",
     "U|http://45.228.234.62:8000/play/a038/index.m3u8",
-    "U|http://168.228.44.241:9997/play/a019/index.m3u8"
+    "U|http://168.228.44.241:9997/play/a019/index.m3u8",
+    "U|http://45.182.22.53:8000/play/a091/index.m3u8"
    ]
   },
   {
@@ -1248,8 +1142,7 @@
    "logo": "",
    "options": [
     "U|http://181.119.177.253:8000/play/a0cv/index.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10692.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10692.m3u8"
+    "U|http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/8438.m3u8"
    ]
   },
   {
@@ -1259,8 +1152,8 @@
    "logo": "",
    "options": [
     "U|https://183.giatvcdn.com/ssh101/ssh101/songoku/chunks.m3u8",
-    "U|https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8",
-    "U|https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8"
+    "U|https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8",
+    "U|https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8"
    ]
   },
   {
@@ -1280,9 +1173,9 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8",
     "R|srregio.online/php/regiotv_external.php?canal=TOTAL MUSIC",
-    "U|http://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8"
+    "U|http://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8",
+    "U|https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8"
    ]
   },
   {
@@ -1314,7 +1207,6 @@
    "logo": "https://i.imgur.com/j2O4ndp.png",
    "options": [
     "U|http://190.60.46.156:8089/TELEMUNDO/index.m3u8",
-    "U|http://168.196.127.137:6001/play/a05t/index.m3u8",
     "U|http://181.119.177.253:8000/play/a0dh/index.m3u8"
    ]
   },
@@ -1324,9 +1216,8 @@
    "group": "Cine y Series",
    "logo": "",
    "options": [
-    "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10770.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10770.m3u8",
-    "U|http://neospaxy.top:8080/8141768508294/fa788c17cffa/10770"
+    "U|http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/10770",
+    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/10770"
    ]
   },
   {
@@ -1368,8 +1259,8 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://streamingcws10.com:1935/telemetrika3/videotelemetrika3/chunklist_w1756871323.m3u8",
     "R|srregio.online/php/regiotv_external.php?canal=CANAL 26 AGUASCALIENTES",
+    "U|http://streamingcws10.com:1935/telemetrika3/videotelemetrika3/chunklist_w1756871323.m3u8",
     "U|https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8"
    ]
   },
@@ -1390,9 +1281,9 @@
    "group": "Kids",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
    "options": [
-    "U|http://187.245.231.226:8000/play/a0lg/index.m3u8",
     "U|http://177.53.153.21:8000/play/a15n/index.m3u8",
-    "U|http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/60870"
+    "U|http://187.245.231.226:8000/play/a0lg/index.m3u8",
+    "U|http://181.119.177.253:8000/play/a01e/index.m3u8"
    ]
   },
   {
@@ -1401,9 +1292,8 @@
    "group": "Kids",
    "logo": "https://images.pluto.tv/channels/619d5e6a093e7c0007489211/colorLogoPNG.png",
    "options": [
-    "U|https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8",
-    "U|https://jmp2.uk/plu-60faffc3fbbc120007fc4376.m3u8",
-    "U|https://jmp2.uk/plu-619d5e6a093e7c0007489211.m3u8"
+    "U|https://jmp2.uk/plu-619d5e6a093e7c0007489211.m3u8",
+    "U|https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8"
    ]
   },
   {
@@ -1413,8 +1303,8 @@
    "logo": "https://i.imgur.com/WxLHBwu.png",
    "options": [
     "U|http://186.33.57.100:8000/play/a1i2/index.m3u8",
-    "U|http://168.228.44.241:9997/play/a07u/index.m3u8",
-    "U|http://168.196.127.137:6001/play/a06j/index.m3u8"
+    "U|http://168.196.127.137:6001/play/a06j/index.m3u8",
+    "U|http://168.228.44.241:9997/play/a07u/index.m3u8"
    ]
   },
   {
@@ -1434,9 +1324,8 @@
    "group": "Kids",
    "logo": "https://images.pluto.tv/channels/5ee92e72fb286e0007285fec/colorLogoPNG.png",
    "options": [
-    "U|https://jmp2.uk/stvp-ATBC3900002PV",
-    "U|https://183.giatvcdn.com/giatvplayout7/giatv-211970/playlist.m3u8",
-    "U|https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8"
+    "U|https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8",
+    "U|https://jmp2.uk/stvp-ATBC3900002PV"
    ]
   },
   {
@@ -1456,9 +1345,9 @@
    "group": "Kids",
    "logo": "https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png",
    "options": [
+    "U|https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8",
     "U|http://starlatino.tv:8880/live/claudio@874/taQzWm6YHRz8/526545.m3u8",
-    "U|https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8",
-    "U|https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8"
+    "U|https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8"
    ]
   },
   {
@@ -1467,8 +1356,7 @@
    "group": "Kids",
    "logo": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png",
    "options": [
-    "U|https://jmp2.uk/plu-64c92fea3c3344000869e8a9.m3u8",
-    "U|http://jmp2.uk/plu-64c92f965580090008084968.m3u8"
+    "U|https://jmp2.uk/plu-64c92f965580090008084968.m3u8"
    ]
   },
   {
@@ -1477,9 +1365,7 @@
    "group": "Kids",
    "logo": "https://images.pluto.tv/channels/5fceaab478f2af00080ff51f/colorLogoPNG.png",
    "options": [
-    "U|https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8",
-    "U|https://dwgcgcahlni2h.cloudfront.net/playlist.m3u8",
-    "U|https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8"
+    "U|https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8"
    ]
   }
  ]
