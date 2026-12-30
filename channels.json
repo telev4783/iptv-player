@@ -1,8 +1,19 @@
 {
  "format": 1,
- "rev": 10,
+ "rev": 11,
  "updated": "2026-12-30",
  "channels": [
+  {
+   "key": "los simpson",
+   "name": "Los Simpson",
+   "group": "Más Famosos",
+   "logo": "https://ssh101.com/img/simptestnews.jpg",
+   "options": [
+    "U|https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8",
+    "U|https://lb.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8",
+    "U|https://bozztv.com/ssh101/ssh101/simptestnews/playlist.m3u8"
+   ]
+  },
   {
    "key": "las estrellas",
    "name": "Las Estrellas",
@@ -21,7 +32,11 @@
    "group": "Más Famosos",
    "logo": "https://i.imgur.com/uZdVSoW.png",
    "options": [
-    "U|http://190.61.101.11:7050/play/a098/index.m3u8?hls"
+    "U|http://190.61.101.11:7050/play/a098/index.m3u8?hls",
+    "U|http://45.5.118.152:8000/play/a03i/index.m3u8",
+    "U|http://168.228.44.241:9997/play/a00z/index.m3u8",
+    "U|http://200.115.120.1:8000/play/ca109/index.m3u8",
+    "U|http://38.65.175.87:8000/play/a0fl/index.m3u8u?hls"
    ]
   },
   {
@@ -30,7 +45,9 @@
    "group": "Más Famosos",
    "logo": "https://i.imgur.com/rRxgBtI.png",
    "options": [
-    "U|http://38.44.109.41:8003/play/a033/index.m3u8"
+    "U|http://187.245.231.227:8000/play/a0ux/index.m3u8",
+    "U|http://38.59.135.250:8001/play/a0cc/index.m3u8",
+    "U|https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8"
    ]
   },
   {
@@ -39,7 +56,12 @@
    "group": "Más Famosos",
    "logo": "https://i.imgur.com/UtFXjIn.png",
    "options": [
-    "U|http://187.245.231.226:8000/play/a0uz/index.m3u8"
+    "U|http://187.245.231.226:8000/play/a0uz/index.m3u8",
+    "U|http://201.174.175.3:8000/play/a0kl/index.m3u8?hls",
+    "U|http://190.61.101.11:7050/play/a09b/index.m3u8?hls",
+    "U|http://45.5.117.57:8200/play/a04u/index.m3u8",
+    "U|http://45.171.64.30:2000/play/a08z/index.m3u8",
+    "U|http://168.228.44.241:9997/play/AZTECA7/index.m3u8"
    ]
   },
   {
@@ -61,7 +83,9 @@
    "options": [
     "U|http://138.121.15.230:9002/DISTRITO-COMEDIA/playlist.m3u8",
     "U|http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8",
-    "U|https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8"
+    "U|https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8",
+    "U|http://186.148.196.100:8000/play/a00c",
+    "U|http://190.60.48.150:8000/play/distrito-comedia/index.m3u8"
    ]
   },
   {
@@ -82,7 +106,9 @@
    "logo": "https://i.imgur.com/00tsvjE.png",
    "options": [
     "U|http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52522.m3u8",
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52522.m3u8"
+    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52522.m3u8",
+    "U|http://190.61.101.11:7050/play/a05c/index.m3u8?hls",
+    "U|http://45.130.161.15:8000/play/a02x/index.m3u8"
    ]
   },
   {
@@ -91,7 +117,9 @@
    "group": "Más Famosos",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
    "options": [
-    "U|http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52523.m3u8"
+    "U|http://38.250.174.39:8199/play/a01l/index.m3u8",
+    "U|http://190.60.60.114:8000/play/a03w/index.m3u8",
+    "U|http://181.78.79.131:8000/play/a0s6"
    ]
   },
   {
@@ -153,7 +181,11 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|http://170.244.209.30:8000/play/a13v/index.m3u8"
+    "U|http://170.244.209.30:8000/play/a13v/index.m3u8",
+    "U|http://186.33.57.100:8000/play/a1x4/index.m3u8",
+    "U|http://190.61.101.11:7050/play/a08l/index.m3u8?hls",
+    "U|https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8",
+    "U|https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8"
    ]
   },
   {
@@ -218,7 +250,9 @@
    "group": "Más Famosos",
    "logo": "",
    "options": [
-    "U|https://stream.ads.ottera.tv/playlist.m3u8?network_id=6403"
+    "U|https://stream.ads.ottera.tv/playlist.m3u8?network_id=6403",
+    "U|https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8",
+    "U|https://jmp2.uk/plu-652e922db4b047000825f975.m3u8"
    ]
   },
   {
@@ -243,7 +277,24 @@
    "group": "Más Famosos",
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
    "options": [
-    "U|http://186.33.57.100:8000/play/a1t9/index.m3u8"
+    "U|http://186.33.57.100:8000/play/a1t9/index.m3u8",
+    "U|https://d.tubi1.apollo.adrise.io/live/fox-tubi-ydqrsr.m3u8",
+    "U|http://168.228.44.241:9997/play/a054/index.m3u8",
+    "U|http://45.167.1.138:8000/play/a05u",
+    "U|http://45.167.1.139:8000/play/a05u",
+    "U|http://45.167.1.136:8000/play/a05u",
+    "U|http://45.167.1.137:8000/play/a05u",
+    "U|http://186.33.57.100:8000/play/a2on/index.m3u8",
+    "U|http://186.33.57.100:8000/play/a2r5/index.m3u8",
+    "U|http://186.33.57.100:8000/play/a2oo/index.m3u8",
+    "U|http://186.33.57.100:8000/play/a2po/index.m3u8",
+    "U|http://190.61.101.11:7050/play/a0a9/index.m3u8?hls",
+    "U|http://186.33.0.57:8000/play/a069/index.m3u8",
+    "U|http://38.225.117.1:9005/play/a027/index.m3u8",
+    "U|http://190.61.101.11:7050/play/a0a4/index.m3u8?hls",
+    "U|http://187.245.231.227:8000/play/a0ve/index.m3u8",
+    "U|http://190.61.101.11:7050/play/a0af/index.m3u8?hls",
+    "U|http://45.185.163.75:8000/play/a0ik/index.m3u8"
    ]
   },
   {
@@ -381,7 +432,9 @@
    "group": "Kids",
    "logo": "https://i.imgur.com/3yXRbQy.png",
    "options": [
-    "U|http://168.228.44.241:9997/play/a031/index.m3u8"
+    "U|http://45.167.1.139:8000/play/a03a",
+    "U|http://45.167.1.137:8000/play/a03a",
+    "U|http://181.224.255.210:8001/play/a0ou/index.m3u8?hls"
    ]
   },
   {
@@ -1413,7 +1466,8 @@
    "group": "Kids",
    "logo": "https://images.pluto.tv/channels/5fceaab478f2af00080ff51f/colorLogoPNG.png",
    "options": [
-    "U|https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8"
+    "U|https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8",
+    "U|https://jmp2.uk/plu-5fceaab478f2af00080ff51f.m3u8"
    ]
   }
  ]
