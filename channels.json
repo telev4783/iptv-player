@@ -1,6 +1,6 @@
 {
  "format": 1,
- "rev": 7,
+ "rev": 8,
  "updated": "2026-12-30",
  "channels": [
   {
@@ -39,8 +39,7 @@
    "group": "Más Famosos",
    "logo": "https://i.imgur.com/UtFXjIn.png",
    "options": [
-    "U|http://187.245.231.226:8000/play/a0uz/index.m3u8",
-    "U|https://us-b8-i-e-mx1.cdn.mdstrm.com/live-stream-gdai/67da2962c4eed1a805b30e61/linear/hls/pa/event/5HKtAWzrTVGjPNdt1HNd_Q/stream/9884c74c-60db-4530-9292-1634cc1e495c:TUL/variant/f92e7aa6e828f6b73159b3ce9b7c48a1/bandwidth/915200.m3u8?aid=5fea09a071a9945deebf5f7c&dnt=true&dual_render=1&access_token=tMrLVzjbxKIK03LbpVRBbgCZyeQpt9yyYUpIWgtMcxWb6XkHpMeqMFa7z1X5cFl2g9QYS9YnCd5&uid=9gIf61kLlTDGjXhivKKw4S6dcpq5nDuP&sid=HdA2KrT16eIGeNAVa8Iv5F87J5Fv3GEG&pid=gGp2v4ZxydKRdn0Xci2j0CBzvMy08v79&ref=www.tvazteca.com&ext_pb=0&adInsertionGoogleStreamId=9884c74c-60db-4530-9292-1634cc1e495c%3ATUL&CMCD=cid%3D%2267da2962c4eed1a805b30e61%22%2Cmtp%3D6200%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22gGp2v4ZxydKRdn0Xci2j0CBzvMy08v79%22&es=us-b8-i-e-mx1.cdn.mdstrm.com&ote=1798752801531&ot=hXsCE4IQZmYXYNYlvYyHuA&proto=https&pz=us"
+    "U|http://187.245.231.226:8000/play/a0uz/index.m3u8"
    ]
   },
   {
