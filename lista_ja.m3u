@@ -10,16 +10,10 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uZdVSoW.png" group-title="Más Famosos",Canal 5 - Opción 1
 http://190.61.101.11:7050/play/a098/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uZdVSoW.png" group-title="Más Famosos",Canal 5 - Opción 2
-http://45.5.118.152:8000/play/a03i/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uZdVSoW.png" group-title="Más Famosos",Canal 5 - Opción 3
-http://168.228.44.241:9997/play/a00z/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uZdVSoW.png" group-title="Más Famosos",Canal 5 - Opción 4
 http://38.65.175.87:8000/play/a0fl/index.m3u8u?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Más Famosos",Azteca Uno - Opción 1
 http://187.245.231.227:8000/play/a0ux/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Más Famosos",Azteca Uno - Opción 2
-http://38.59.135.250:8001/play/a0cc/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Más Famosos",Azteca Uno - Opción 3
 https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="Más Famosos",Azteca 7 - Opción 1
 http://187.245.231.226:8000/play/a0uz/index.m3u8
@@ -30,12 +24,8 @@ http://190.61.101.11:7050/play/a09b/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="Más Famosos",Azteca 7 - Opción 4
 http://45.171.64.30:2000/play/a08z/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="Más Famosos",Azteca 7 - Opción 5
-http://168.228.44.241:9997/play/AZTECA7/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="Más Famosos",Azteca 7 - Opción 6
 http://45.5.117.57:8200/play/a04u/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lKrRvtS.png" group-title="Más Famosos",Imagen TV - Opción 1
-https://cdn.streamhispanatv.net:3587/live/imagentvlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/lKrRvtS.png" group-title="Más Famosos",Imagen TV - Opción 2
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Más Famosos",Distrito Comedia - Opción 1
 http://138.121.15.230:9002/DISTRITO-COMEDIA/playlist.m3u8
@@ -48,16 +38,12 @@ http://190.60.48.150:8000/play/distrito-comedia/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Más Famosos",ESPN - Opción 1
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52524.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Más Famosos",ESPN - Opción 2
-http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18516.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Más Famosos",ESPN - Opción 3
 http://168.228.44.241:9997/play/a06p/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Más Famosos",ESPN 2 - Opción 1
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52522.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Más Famosos",ESPN 2 - Opción 2
-http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52522.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Más Famosos",ESPN 2 - Opción 3
 http://190.61.101.11:7050/play/a05c/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Más Famosos",ESPN 2 - Opción 4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Más Famosos",ESPN 2 - Opción 3
 http://45.130.161.15:8000/play/a02x/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Más Famosos",ESPN 3 - Opción 1
 http://38.250.174.39:8199/play/a01l/index.m3u8
@@ -65,9 +51,7 @@ http://38.250.174.39:8199/play/a01l/index.m3u8
 http://190.60.60.114:8000/play/a03w/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Más Famosos",ESPN 3 - Opción 3
 http://181.78.79.131:8000/play/a0s6
-#EXTINF:-1 group-title="Más Famosos",Fox Sports 3 - Opción 1
-http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10084.m3u8
-#EXTINF:-1 group-title="Más Famosos",Fox Sports 3 - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Fox Sports 3 - Opción 1
 http://181.115.239.66:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Más Famosos",TUDN - Opción 1
 http://181.119.177.253:8000/play/a0ds/index.m3u8
@@ -80,35 +64,23 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u
 #EXTINF:-1 tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Más Famosos",Claro Sports - Opción 1
 http://45.182.22.53:8000/play/a09x/index.m3u8?fbclid=Iwb21leAUpZV5jbGNrBSllUmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEe6T7KyltuhxZUKGf2hFi8JWpnhnH0S2NIFUXX4PA0TJvdNKiyJ6xMB_cKg58_aem_3yQIfSJ_A-clU4K8PJSj7w
 #EXTINF:-1 tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Más Famosos",Claro Sports - Opción 2
-http://181.119.177.253:8000/play/a00t/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Más Famosos",Claro Sports - Opción 3
 http://187.245.231.227:8000/play/a0qe/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Claro Sports 2 - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Claro Sports 2 - Opción 1
 http://45.182.22.53:8000/play/a09x/index.m3u8?fbclid=Iwb21leAUpZV5jbGNrBSllUmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEe6T7KyltuhxZUKGf2hFi8JWpnhnH0S2NIFUXX4PA0TJvdNKiyJ6xMB_cKg58_aem_3yQIfSJ_A-clU4K8PJSj7w
-#EXTINF:-1 group-title="Más Famosos",Claro Sports 2 - Opción 2
-http://201.207.54.159:8000/play/a06m/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Claro Sports 2 - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Claro Sports 2 - Opción 2
 http://181.119.177.253:8000/play/a00u/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Azteca Deportes - Opción 1
-http://170.244.209.30:8000/play/a13v/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Azteca Deportes - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Azteca Deportes - Opción 1
 http://186.33.57.100:8000/play/a1x4/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Azteca Deportes - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Azteca Deportes - Opción 2
 http://190.61.101.11:7050/play/a08l/index.m3u8?hls
-#EXTINF:-1 group-title="Más Famosos",Azteca Deportes - Opción 4
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Azteca Deportes - Opción 3
 https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8
-#EXTINF:-1 group-title="Más Famosos",Azteca Deportes - Opción 5
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Azteca Deportes - Opción 4
 https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
-#EXTINF:-1 group-title="Más Famosos",Tlnovelas - Opción 1
-http://138.121.15.230:9002/TELENOVELAS/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Tlnovelas - Opción 2
-http://190.60.48.150:8000/play/tlnovelas/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="Más Famosos",Canal Once - Opción 1
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="Más Famosos",Canal Once - Opción 2
 https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="Más Famosos",Canal Once - Opción 3
-https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="Más Famosos",Univision - Opción 1
 http://138.121.15.230:9002/UNIVISION/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="Más Famosos",Univision - Opción 2
@@ -124,86 +96,66 @@ https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="Más Famosos",ADN 40 - Opción 1
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52474.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="Más Famosos",ADN 40 - Opción 2
-http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/52474
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="Más Famosos",ADN 40 - Opción 3
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
-#EXTINF:-1 group-title="Más Famosos",Milenio - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Milenio - Opción 1
 https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
-#EXTINF:-1 group-title="Más Famosos",Milenio - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Milenio - Opción 2
 https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
-#EXTINF:-1 group-title="Más Famosos",Multimedios - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Multimedios - Opción 1
 https://mdstrm.com/live-stream-playlist/5d4b0fec848918070128c8cb.m3u8
-#EXTINF:-1 group-title="Más Famosos",Multimedios - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Multimedios - Opción 2
 https://mdstrm.com/live-stream-playlist/5d56ed29c92dd106ff01543b.m3u8
-#EXTINF:-1 group-title="Más Famosos",Multimedios - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Multimedios - Opción 3
 https://mdstrm.com/live-stream-playlist/5d9e440d675235586a92be7f.m3u8
-#EXTINF:-1 group-title="Más Famosos",Multimedios - Opción 4
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Multimedios - Opción 4
 https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
-#EXTINF:-1 group-title="Más Famosos",Multimedios - Opción 5
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Multimedios - Opción 5
 https://mdstrm.com/live-stream-playlist/57bf686a61ff39e1085d43e1.m3u8
-#EXTINF:-1 group-title="Más Famosos",Multimedios - Opción 6
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Multimedios - Opción 6
 https://mdstrm.com/live-stream-playlist/5c54d38ca392a5119bb0aa0d.m3u8
-#EXTINF:-1 group-title="Más Famosos",Multimedios - Opción 7
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Multimedios - Opción 7
 https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
-#EXTINF:-1 group-title="Más Famosos",Multimedios - Opción 8
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Multimedios - Opción 8
 https://mdstrm.com/live-stream-playlist/5d5d51a4e9a40e25f4a0332c.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 1
-http://186.33.57.100:8000/play/a1t9/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 2
-http://168.228.44.241:9997/play/a054/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 3
-http://45.167.1.138:8000/play/a05u
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 4
-http://45.167.1.139:8000/play/a05u
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 5
-http://45.167.1.136:8000/play/a05u
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 6
 http://45.167.1.137:8000/play/a05u
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 7
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 2
 http://186.33.57.100:8000/play/a2on/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 3
 http://186.33.57.100:8000/play/a2r5/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 9
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 4
 http://186.33.57.100:8000/play/a2oo/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 10
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 5
 http://186.33.57.100:8000/play/a2po/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 11
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 6
 http://190.61.101.11:7050/play/a0a9/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 12
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 7
 http://186.33.0.57:8000/play/a069/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 13
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 8
 http://38.225.117.1:9005/play/a027/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 14
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 9
 http://190.61.101.11:7050/play/a0a4/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 15
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 10
 http://187.245.231.227:8000/play/a0ve/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 16
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 11
 http://190.61.101.11:7050/play/a0af/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Más Famosos",FOX - Opción 17
-http://45.185.163.75:8000/play/a0ik/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",De Película - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",De Película - Opción 1
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52507.m3u8
-#EXTINF:-1 group-title="Más Famosos",De Película - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",De Película - Opción 2
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52507.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="Más Famosos",Golden - Opción 1
-http://138.121.15.230:9002/GOLDEN/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="Más Famosos",Golden - Opción 2
 http://45.171.64.30:6060/play/a013/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="Más Famosos",Golden - Opción 3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="Más Famosos",Golden - Opción 2
 https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Más Famosos",Golden Edge - Opción 1
 http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Más Famosos",Golden Edge - Opción 2
-http://181.78.8.199:8000/play/a0ab/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Más Famosos",Golden Edge - Opción 3
 http://38.224.48.4:8000/play/a0s3/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Más Famosos",Golden Edge - Opción 4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Más Famosos",Golden Edge - Opción 3
 http://38.236.104.163:51002/play/a09n/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Más Famosos",Golden Premier - Opción 1
-http://45.186.106.207:8000/play/a06v/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Más Famosos",Golden Premier - Opción 2
 http://200.115.96.61:9090/play/a0do/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Más Famosos",Golden Premier - Opción 3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Más Famosos",Golden Premier - Opción 2
 http://45.5.117.188:8000/play/a00l/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B26qL3e.png" group-title="Deportes",Sun Channel - Opción 1
 http://168.196.127.137:6001/play/a06p/index.m3u8
@@ -215,8 +167,6 @@ http://45.166.93.156:9999/play/a0f3/index.m3u8
 http://181.78.8.199:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids",Disney Channel - Opción 3
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/8361.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids",Disney Channel - Opción 4
-http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/8934
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Jr - Opción 1
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52517.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Jr - Opción 2
@@ -229,19 +179,15 @@ http://45.167.1.138:8000/play/a00w
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10041.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids",Nickelodeon - Opción 2
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/8895.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids",Nickelodeon - Opción 3
-http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/61632
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="Kids",Nick Jr - Opción 1
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="Kids",Nick Jr - Opción 2
 http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/9017
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="Kids",Nick Jr - Opción 3
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/5465.m3u8
-#EXTINF:-1 group-title="Kids",Discovery Kids - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Kids",Discovery Kids - Opción 1
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10693.m3u8
-#EXTINF:-1 group-title="Kids",Discovery Kids - Opción 2
-http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/10693.m3u8
-#EXTINF:-1 group-title="Kids",Discovery Kids - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Kids",Discovery Kids - Opción 2
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Kids",Tooncast - Opción 1
 http://45.167.1.139:8000/play/a03a
@@ -255,16 +201,9 @@ http://181.119.177.253:8000/play/a06c/index.m3u8
 http://186.33.0.57:8000/play/a02s/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids",BabyFirst - Opción 3
 http://209.14.119.203:8000/play/a06y/index.m3u8
-#EXTINF:-1 group-title="Kids",Baby TV - Opción 1
-http://181.224.255.210:8001/play/a0pz/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Cine y Series",HBO - Opción 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Cine y Series",HBO - Opción 2
-http://181.79.87.131:8000/play/a0ei/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Cine y Series",HBO - Opción 3
-http://190.60.60.114:8000/play/a04d/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Cine y Series",HBO - Opción 4
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18422.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Cine y Series",HBO 2 - Opción 1
 http://45.171.64.30:6060/play/a00i/index.m3u8
@@ -272,11 +211,7 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 https://streaming.onnethn.com/HBO2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Cine y Series",HBO 2 - Opción 3
 http://168.228.44.241:9997/play/a00c/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",HBO Plus - Opción 1
-http://181.119.177.253:8000/play/a00z/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",HBO Plus - Opción 2
-http://201.174.175.3:8000/play/a0y2/index.m3u8?hls
-#EXTINF:-1 group-title="Cine y Series",HBO Plus - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",HBO Plus - Opción 1
 http://168.228.44.241:9997/play/a00d/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Cine y Series",HBO Family - Opción 1
 http://45.171.64.30:6060/play/a00k/index.m3u8
@@ -284,76 +219,52 @@ http://45.171.64.30:6060/play/a00k/index.m3u8
 http://168.194.103.219:2550/play/a04v/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Cine y Series",HBO Family - Opción 3
 http://190.108.83.69:8000/play/a03x/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Cine y Series",HBO Family - Opción 4
-http://190.60.59.60:8000/play/a0tn/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",HBO Xtreme - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",HBO Xtreme - Opción 1
 http://45.171.64.30:6060/play/a00l/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",HBO Xtreme - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",HBO Xtreme - Opción 2
 http://168.228.44.241:9997/play/a00f/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",HBO Xtreme - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",HBO Xtreme - Opción 3
 http://186.33.1.71:8000/play/a0l6/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Cine y Series",Cinemax - Opción 1
-http://168.228.44.241:9997/play/a02r/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Cine y Series",Cinemax - Opción 2
-http://181.119.177.253:8000/play/a0ei/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Cine y Series",Cinemax - Opción 3
-http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="Cine y Series",TNT - Opción 1
 http://138.121.15.230:9002/TNT/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="Cine y Series",TNT - Opción 2
-http://168.228.44.241:9997/play/a05s/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/T4A6rEI.png" group-title="Cine y Series",TNT - Opción 3
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10059.m3u8
-#EXTINF:-1 group-title="Cine y Series",TNT Series - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",TNT Series - Opción 1
 https://streaming.onnethn.com/TNT_SERIES/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",TNT Series - Opción 2
-http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18496.m3u8
-#EXTINF:-1 group-title="Cine y Series",TNT Series - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",TNT Series - Opción 2
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18496.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Cine y Series",FX - Opción 1
-http://45.186.106.207:8000/play/a00y/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Cine y Series",FX - Opción 2
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52534.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Cine y Series",FX - Opción 3
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Cine y Series",FX - Opción 2
 http://181.224.255.210:8001/play/a0ge/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Cine y Series",AXN - Opción 1
-http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10680.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Cine y Series",AXN - Opción 2
 http://138.121.15.230:9002/AXN/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Cine y Series",AXN - Opción 3
-http://181.119.215.61:8000/play/a0iy/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Cine y Series",AXN - Opción 4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Cine y Series",AXN - Opción 2
 http://181.224.255.210:8001/play/a0m8/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Cine y Series",AXN - Opción 5
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Cine y Series",AXN - Opción 3
 http://45.5.116.228:8000/play/a0iy/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",Warner - Opción 1
-http://45.5.116.228:8000/play/a07j/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",Warner - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",Warner - Opción 1
 http://38.134.250.110:8000/play/a029/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",Warner - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",Warner - Opción 2
 http://181.78.4.253:11003/play/a0cq/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",Sony - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",Sony - Opción 1
 http://181.119.177.253:8000/play/a03z/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",Sony - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",Sony - Opción 2
 https://streaming.onnethn.com/SONY_HD/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",Sony - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",Sony - Opción 3
 http://168.228.44.241:9997/play/a03c/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Cine y Series",Sony Movies - Opción 1
 http://186.148.196.82:8001/play/a0a4
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Cine y Series",Sony Movies - Opción 2
-http://186.33.0.57:8000/play/a023/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",Studio Universal - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",Studio Universal - Opción 1
 http://181.119.177.253:8000/play/a0ej/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",Studio Universal - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",Studio Universal - Opción 2
 http://45.171.64.30:6060/play/a02b/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",Studio Universal - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",Studio Universal - Opción 3
 http://38.250.174.39:8199/play/a010/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" group-title="Cine y Series",AMC - Opción 1
 http://45.171.64.30:6060/play/a051/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" group-title="Cine y Series",AMC - Opción 2
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/5553.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yj8RNnG.png" group-title="Cine y Series",AMC - Opción 3
-https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Cine y Series",Comedy Central - Opción 1
 http://181.224.255.210:8001/play/a0ew/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Cine y Series",Comedy Central - Opción 2
@@ -362,19 +273,13 @@ http://38.250.174.39:8199/play/a01d/index.m3u8
 http://45.186.254.75:8000/play/a04c/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Cine y Series",Comedy Central - Opción 4
 https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8
-#EXTINF:-1 group-title="Cine y Series",A&E - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",A&E - Opción 1
 http://45.186.106.207:8000/play/a01n/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",A&E - Opción 2
-http://45.228.234.62:8000/play/a032/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",A&E - Opción 3
-http://181.78.8.199:8000/play/a0k0/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",A&E - Opción 4
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",A&E - Opción 2
 http://38.250.174.39:8199/play/a012/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",E! - Opción 1
-http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10007.m3u8
-#EXTINF:-1 group-title="Cine y Series",E! - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",E! - Opción 1
 http://45.228.234.62:8000/play/a051/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",E! - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",E! - Opción 2
 http://187.245.231.226:8000/play/a0nz/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Cine y Series",Lifetime - Opción 1
 http://45.171.64.30:6060/play/a01u/index.m3u8
@@ -392,12 +297,6 @@ http://45.171.64.30:6060/play/a04n/index.m3u8
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10049.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Otros",Discovery Channel - Opción 1
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52508.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Otros",Discovery Channel - Opción 2
-http://45.171.64.30:6060/play/a032/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Otros",Discovery Channel - Opción 3
-http://181.78.211.244:8000/play/a08i/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Otros",Discovery Channel - Opción 4
-http://45.130.161.15:8000/play/a033/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Otros",National Geographic - Opción 1
 http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/5714.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Otros",National Geographic - Opción 2
@@ -407,18 +306,12 @@ http://187.245.231.226:8000/play/a0lp/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Otros",Animal Planet - Opción 1
 http://45.171.64.30:6060/play/a033/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Otros",Animal Planet - Opción 2
-http://181.79.151.187:9000/play/a01d
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Otros",Animal Planet - Opción 3
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52477.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Otros",History - Opción 1
-http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52541.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Otros",History - Opción 2
-http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/61816
-#EXTINF:-1 group-title="Otros",Discovery Science - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Otros",Discovery Science - Opción 1
 http://45.171.64.30:6060/play/a007/index.m3u8
-#EXTINF:-1 group-title="Otros",Discovery Science - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Otros",Discovery Science - Opción 2
 http://45.130.161.15:8000/play/a00f/index.m3u8
-#EXTINF:-1 group-title="Otros",Discovery Science - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Otros",Discovery Science - Opción 3
 http://168.228.44.241:9997/play/a06y/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png" group-title="Otros",Discovery Turbo - Opción 1
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18522.m3u8
@@ -436,51 +329,39 @@ http://38.250.174.39:8199/play/a01i/index.m3u8
 http://181.119.177.253:8000/play/a0cs/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Otros",Discovery World - Opción 4
 http://38.252.208.34:40000/play/a0m1/index.m3u8
-#EXTINF:-1 group-title="Otros",Nat Geo Wild - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Otros",Nat Geo Wild - Opción 1
 http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/4604.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Otros",Bandamax - Opción 1
-http://181.78.8.199:8000/play/a0g9/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Otros",Bandamax - Opción 2
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18552.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Otros",Bandamax - Opción 3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="Otros",Bandamax - Opción 2
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52490.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NVxHxJn.png" group-title="Otros",TeleHit - Opción 1
-http://186.148.196.100:8000/play/a01s
-#EXTINF:-1 group-title="Más Famosos",eltrece - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",eltrece - Opción 1
 http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/18719
-#EXTINF:-1 group-title="Más Famosos",eltrece - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",eltrece - Opción 2
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18719.m3u8
-#EXTINF:-1 group-title="Más Famosos",eltrece - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",eltrece - Opción 3
 http://190.108.83.69:8000/play/a01d/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",eltrece - Opción 4
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",eltrece - Opción 4
 http://200.7.99.59:8000/play/a0gm/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Telemundo Puerto Rico - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Telemundo Puerto Rico - Opción 1
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-#EXTINF:-1 group-title="Más Famosos",Pasiones - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Pasiones - Opción 1
 http://45.5.116.228:8000/play/a0kq/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Pasiones - Opción 2
-http://45.5.118.152:8000/play/a06d/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Pasiones - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Pasiones - Opción 2
 http://181.224.255.210:8001/play/a0s0/index.m3u8?hls
-#EXTINF:-1 group-title="Más Famosos",Antena 3 - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Antena 3 - Opción 1
 http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/5555.m3u8
-#EXTINF:-1 group-title="Más Famosos",Antena 3 - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Antena 3 - Opción 2
 http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/5555
-#EXTINF:-1 group-title="Más Famosos",Antena 3 - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Antena 3 - Opción 3
 http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/5555
-#EXTINF:-1 group-title="Más Famosos",Caracol - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Caracol - Opción 1
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18402.m3u8
-#EXTINF:-1 group-title="Más Famosos",Caracol - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Caracol - Opción 2
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18402.m3u8
-#EXTINF:-1 group-title="Más Famosos",Caracol - Opción 3
-http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/18723
-#EXTINF:-1 group-title="Más Famosos",Caracol - Opción 4
-http://45.5.117.57:8200/play/a0e9/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",RCN - Opción 1
-http://38.134.250.110:8000/play/a00i/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",RCN - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",RCN - Opción 1
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/18437.m3u8
-#EXTINF:-1 group-title="Más Famosos",RCN - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",RCN - Opción 2
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18437.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="Más Famosos",Latina - Opción 1
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
@@ -488,46 +369,30 @@ https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10788.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="Más Famosos",Latina - Opción 3
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
-#EXTINF:-1 group-title="Más Famosos",América TV - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",América TV - Opción 1
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/10072.m3u8
-#EXTINF:-1 group-title="Más Famosos",América TV - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",América TV - Opción 2
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10072.m3u8
-#EXTINF:-1 group-title="Más Famosos",América TV - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",América TV - Opción 3
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/58741.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1pA0Tid.png" group-title="Más Famosos",ATV - Opción 1
 http://45.171.108.253:8888/ATV/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1pA0Tid.png" group-title="Más Famosos",ATV - Opción 2
-http://181.224.255.210:8001/play/a0s6/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1pA0Tid.png" group-title="Más Famosos",ATV - Opción 3
 http://190.93.224.42/ATV/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Unicable - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Unicable - Opción 1
 http://177.10.184.60:8002/play/a01o/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Unicable - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Unicable - Opción 2
 http://186.33.1.71:8000/play/a04x/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Unicable - Opción 3
-http://31.207.91.233:8000/play/a0bw/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Discovery H&H - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Discovery H&H - Opción 1
 http://45.171.64.30:6060/play/a040/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Discovery H&H - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Discovery H&H - Opción 2
 http://168.228.44.241:9997/play/a02j/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Discovery H&H - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Discovery H&H - Opción 3
 http://179.60.224.196:8000/play/a0ey/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Discovery H&H - Opción 4
-http://181.78.8.199:8000/play/a071/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",History 2 - Opción 1
-http://45.171.64.30:6060/play/a00t/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",History 2 - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",History 2 - Opción 1
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/10175.m3u8
-#EXTINF:-1 group-title="Más Famosos",History 2 - Opción 3
-http://138.121.15.230:9002/HISTORY-2/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Nat Geo - Opción 1
-http://45.5.118.152:8000/play/a01w/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Nat Geo - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",Nat Geo - Opción 1
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Nat Geo - Opción 3
-http://179.1.139.84:8000/play/a0kt/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",Nat Geo - Opción 4
-http://181.224.255.210:8001/play/a0m2/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Cine y Series",Star Channel - Opción 1
 http://45.130.161.15:8000/play/a044/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Cine y Series",Star Channel - Opción 2
@@ -535,11 +400,7 @@ http://181.225.101.11:4500/play/a037/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Cine y Series",Star Channel - Opción 3
 http://186.148.196.67:8800/play/a0gx
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="Cine y Series",Warner Channel - Opción 1
-http://38.134.250.110:8000/play/a029/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="Cine y Series",Warner Channel - Opción 2
 http://181.78.4.253:11003/play/a0cq/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="Cine y Series",Warner Channel - Opción 3
-http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Cine y Series",Cinecanal - Opción 1
 http://181.78.21.38:8000/play/a09o/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Cine y Series",Cinecanal - Opción 2
@@ -554,69 +415,45 @@ http://168.228.44.241:9997/play/a02p/index.m3u8
 https://streaming.onnethn.com/MULTIPREMIER/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/H3PzGZW.png" group-title="Más Famosos",Multipremier - Opción 4
 http://168.196.127.137:6001/play/a08n/index.m3u8
-#EXTINF:-1 group-title="Deportes",Sky Sports LaLiga - Opción 1
-http://181.119.177.253:8000/play/a0dz/index.m3u8
-#EXTINF:-1 group-title="Deportes",Sky Sports LaLiga - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Deportes",Sky Sports LaLiga - Opción 1
 http://186.33.1.71:8000/play/a03u/index.m3u8
-#EXTINF:-1 group-title="Deportes",Sky Sports LaLiga - Opción 3
-http://190.61.101.11:7050/play/a04g/index.m3u8?hls
-#EXTINF:-1 group-title="Deportes",Sky Sports LaLiga - Opción 4
-http://45.5.118.152:8000/play/a08f/index.m3u8
-#EXTINF:-1 group-title="Deportes",Fox Sports Premium - Opción 1
-http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/9981.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports - Opción 1
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/73176.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports - Opción 2
 http://vivaelbetis.neospaxy.top:8080/191709404411141/32618032bdc9/9979
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports - Opción 3
 http://45.170.130.224:8000/play/a020/index.m3u8
-#EXTINF:-1 group-title="Deportes",DIRECTV Sports - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Deportes",DIRECTV Sports - Opción 1
 http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4748.m3u8
-#EXTINF:-1 group-title="Deportes",DIRECTV Sports 2 - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Deportes",DIRECTV Sports 2 - Opción 1
 http://38.252.208.34:40000/play/a0l5/index.m3u8
-#EXTINF:-1 group-title="Deportes",DIRECTV Sports 2 - Opción 2
-http://181.78.42.158:8060/play/a0es/index.m3u8
-#EXTINF:-1 group-title="Deportes",DIRECTV Sports 2 - Opción 3
-http://190.7.19.197:9000/play/a09h/index.m3u8
-#EXTINF:-1 group-title="Deportes",DIRECTV Sports 2 - Opción 4
+#EXTINF:-1 tvg-logo="" group-title="Deportes",DIRECTV Sports 2 - Opción 2
 http://38.187.7.251:8000/play/a0i3/index.m3u8
-#EXTINF:-1 group-title="Deportes",DIRECTV Sports 2 - Opción 5
+#EXTINF:-1 tvg-logo="" group-title="Deportes",DIRECTV Sports 2 - Opción 3
 http://45.188.229.33:8000/play/a1ix/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports - Opción 1
-http://177.53.153.207:8000/play/a008/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports - Opción 2
 http://190.128.255.62:2222/play/a0gu/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports - Opción 3
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports - Opción 2
 http://200.219.40.1:8000/play/a07j/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Deportes",Fox Sports 2 - Opción 1
-http://177.53.153.207:8000/play/a006/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Deportes",Fox Sports 2 - Opción 2
-http://181.115.239.66:8000/play/a00p/index.m3u8
-#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Deportes",Fox Sports 2 - Opción 3
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/9983.m3u8
-#EXTINF:-1 group-title="Kids",Baby first - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Kids",Baby first - Opción 1
 http://209.14.119.203:8000/play/a06y/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Más Famosos",Bitme - Opción 1
-http://181.78.8.199:8000/play/a0ga/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Más Famosos",Bitme - Opción 2
-http://38.236.104.19:51002/play/a0fa/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png" group-title="Más Famosos",Bob Esponja - Opción 1
 https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png" group-title="Más Famosos",Bob Esponja - Opción 2
 https://jmp2.uk/stvp-MXBA49000844T
-#EXTINF:-1 group-title="Kids",DISNEY - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Kids",DISNEY - Opción 1
 http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
-#EXTINF:-1 group-title="Kids",DISNEY - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Kids",DISNEY - Opción 2
 http://181.224.255.210:8001/play/a0oe/index.m3u8?hls
-#EXTINF:-1 group-title="Kids",DISNEY - Opción 3
-http://38.250.174.39:8199/play/a03h/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",GARAGETV - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",GARAGETV - Opción 1
 https://stream1.sersat.com/hls/garagetv.m3u8
-#EXTINF:-1 group-title="Más Famosos",GARAGETV - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",GARAGETV - Opción 2
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52535.m3u8
-#EXTINF:-1 group-title="Más Famosos",NETTV - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",NETTV - Opción 1
 https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/chunks.m3u8
-#EXTINF:-1 group-title="Más Famosos",NETTV - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",NETTV - Opción 2
 https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/nettv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Deportes",FOX DEPORTES - Opción 1
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/71838.m3u8
@@ -624,13 +461,11 @@ http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/71838.m3u8
 http://neospaxy.top:8080/live/8141768508294/fa788c17cffa/71838.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Deportes",FOX DEPORTES - Opción 3
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/71838.m3u8
-#EXTINF:-1 group-title="Más Famosos",NATGEO - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",NATGEO - Opción 1
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",NATGEO - Opción 2
-http://179.1.139.84:8000/play/a0kt/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",NATGEO - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",NATGEO - Opción 2
 http://181.224.255.210:8001/play/a0m2/index.m3u8?hls
-#EXTINF:-1 group-title="Más Famosos",NATGEO - Opción 4
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",NATGEO - Opción 3
 http://38.236.104.145:51002/play/a0gf/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="Más Famosos",ESTRELLA TV - Opción 1
 https://estrellatv-oando.amagi.tv/playlist.m3u8
@@ -650,67 +485,47 @@ https://streaming.onnethn.com/UNIMAS/index.m3u8
 https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="Más Famosos",UNIMAS - Opción 3
 https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8
-#EXTINF:-1 group-title="Más Famosos",DPELICULA - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",DPELICULA - Opción 1
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52507.m3u8
-#EXTINF:-1 group-title="Más Famosos",DPELICULA - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",DPELICULA - Opción 2
 http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52507.m3u8
-#EXTINF:-1 group-title="Más Famosos",DHE - Opción 1
-http://168.228.44.241:9997/play/a019/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",DHE - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",DHE - Opción 1
 http://45.182.22.53:8000/play/a091/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",DHE - Opción 3
-http://45.228.234.62:8000/play/a038/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",DHE - Opción 4
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",DHE - Opción 2
 http://45.130.161.15:8000/play/a02r/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",DISCOVERY ID - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",DISCOVERY ID - Opción 1
 http://186.148.196.100:8000/play/a00n
-#EXTINF:-1 group-title="Más Famosos",DISCOVERY ID - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",DISCOVERY ID - Opción 2
 http://38.250.174.39:8199/play/a03f/index.m3u8
-#EXTINF:-1 group-title="Más Famosos",DISCOVERY ID - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",DISCOVERY ID - Opción 3
 http://45.171.64.30:8800/play/a05e
-#EXTINF:-1 group-title="Más Famosos",DISCOVERY ID - Opción 4
-http://181.119.177.253:8000/play/a0cv/index.m3u8
-#EXTINF:-1 group-title="Kids",NICK 2 - Opción 1
-http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52561.m3u8
-#EXTINF:-1 group-title="Kids",NICK 2 - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Kids",NICK 2 - Opción 1
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/52561.m3u8
-#EXTINF:-1 group-title="Kids",NICK 2 - Opción 3
+#EXTINF:-1 tvg-logo="" group-title="Kids",NICK 2 - Opción 2
 http://vivaelbetis.neospaxy.top:8080/live/191709404411141/32618032bdc9/18481.m3u8
-#EXTINF:-1 group-title="Más Famosos",TOTAL MUSIC - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Kids",NICK 2 - Opción 3
+http://neospaxy.top:8080/live/4621755448830872/a87441d3e2fe/52561.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",TOTAL MUSIC - Opción 1
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Más Famosos",TOTAL MUSIC - Opción 2
-http://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="Más Famosos",TOTAL MUSIC 80S - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",TOTAL MUSIC 80S - Opción 1
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/playlist.m3u8
-#EXTINF:-1 group-title="Más Famosos",TOTAL MUSIC 80S - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",TOTAL MUSIC 80S - Opción 2
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Más Famosos",TOTAL MUSIC 00S - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",TOTAL MUSIC 00S - Opción 1
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="Más Famosos",TELEMUNDO INTERNACIONAL - Opción 1
 http://190.60.46.156:8089/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="Más Famosos",TELEMUNDO INTERNACIONAL - Opción 2
-http://181.119.177.253:8000/play/a0dh/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="Más Famosos",TELEMUNDO INTERNACIONAL - Opción 3
 http://138.121.15.230:9002/TELEMUNDO/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",UNIVERSAL CHANNEL - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",UNIVERSAL CHANNEL - Opción 1
 http://181.65.191.173:8069/play/a0gl
-#EXTINF:-1 group-title="Cine y Series",UNIVERSAL CHANNEL - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Cine y Series",UNIVERSAL CHANNEL - Opción 2
 http://200.49.242.13:8000/play/a01a/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",UNIVERSAL CHANNEL - Opción 3
-http://38.250.174.39:8199/play/a01f/index.m3u8
-#EXTINF:-1 group-title="Cine y Series",UNIVERSAL CHANNEL - Opción 4
-https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
-#EXTINF:-1 group-title="Más Famosos",CHESPIRITO - Opción 1
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",CHESPIRITO - Opción 1
 https://183.giatvcdn.com/giatvplayout7/giatv-211111/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Más Famosos",CHESPIRITO - Opción 2
+#EXTINF:-1 tvg-logo="" group-title="Más Famosos",CHESPIRITO - Opción 2
 https://183.giatvcdn.com/giatvplayout7/giatv-211111/playlist.m3u8
-#EXTINF:-1 group-title="Más Famosos",CANAL 26 AGUASCALIENTES - Opción 1
-http://streamingcws10.com:1935/telemetrika3/videotelemetrika3/chunklist_w1756871323.m3u8
-#EXTINF:-1 group-title="Más Famosos",CANAL 26 AGUASCALIENTES - Opción 2
-https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="Kids",Clan - Opción 1
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_dvr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="Kids",Clan - Opción 2
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Kids",Cartoonito SD - Opción 1
 http://181.119.177.253:8000/play/a01e/index.m3u8
@@ -728,13 +543,9 @@ https://jmp2.uk/stvp-MXBD1700017ZR
 http://168.196.127.137:6001/play/a06j/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids",BabyFirst Spanish - Opción 2
 http://168.228.44.241:9997/play/a07u/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids",BabyFirst Spanish - Opción 3
-http://209.14.119.203:8000/play/a06y/index.m3u8
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/31/22/1735657792230/b870c45f862d_480_270.png" group-title="Kids",FMH Kids - Opción 1
-http://38.3.176.165:15002/play/a03b/index.m3u8
-#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/31/22/1735657792230/b870c45f862d_480_270.png" group-title="Kids",FMH Kids - Opción 2
 http://181.225.96.98:8000/play/a01w/index.m3u8
-#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/31/22/1735657792230/b870c45f862d_480_270.png" group-title="Kids",FMH Kids - Opción 3
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/31/22/1735657792230/b870c45f862d_480_270.png" group-title="Kids",FMH Kids - Opción 2
 http://181.78.21.171:8000/play/a09a/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ee92e72fb286e0007285fec/colorLogoPNG.png" group-title="Kids",Naruto - Opción 1
 https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8
